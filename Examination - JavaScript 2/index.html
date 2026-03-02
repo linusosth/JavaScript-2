@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamagotchi</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Tamagotchi</h1>
+    </header>
+    <main>
+        <form id="adoptForm">
+            <label for="petNameInput">Name</label>
+            <input id="petNameInput" type="text" placeholder="Pet name" required minlength="1" maxlength="20">
+            <button type="button" id="randomNameBtn">Random name</button>
+            <label for="animalTypeSelect">Type</label>
+            <select id="animalTypeSelect">
+                <option value="mametchi">Mametchi</option>
+                <option value="kuchipatchi">Kuchipatchi</option>
+                <option value="mimitchi">Mimitchi</option>
+                <option value="tamatchi">Tamatchi</option>
+            </select>
+            <button type="submit">Adopt</button>
+        </form>
+        <div id="gameLayout">
+            <section id="petSection">
+                <h2>Your pets</h2>
+                <div id="petsContainer"></div>
+            </section>
+            <section id="logSection">
+                <h2>Activity log</h2>
+                <ul id="activityLog"></ul>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <small>Project: Tamagotchi</small>
+    </footer>
+</body>
+</html>

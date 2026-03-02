@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #1c1f26;
+  color: #66e0ff;
+}
+
+main {
+  padding: 16px;
+}
+
+header,
+footer {
+  text-align: center;
+  padding: 16px;
+}
+
+
+#adoptForm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+#adoptForm button {
+  cursor: pointer;
+}
+
+
+#gameLayout {
+  display: flex;
+  gap: 16px;
+}
+
+#petSection {
+  flex: 1;
+}
+
+#logSection {
+  width: 160px;
+}
+
+
+#petsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pet-card {
+  width: 190px;
+  height: 400px;
+  border: 1px solid #aaa;
+  padding: 10px;
+  background: #eee;
+  color: black;
+  display: flex;
+  flex-direction: column;
+}
+
+.pet-card img {
+  width: 100%;
+  height: 90px;
+  object-fit: contain;
+}
+
+.pet-card progress {
+  width: 100%;
+}
+
+
+
+.pet-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.pet-actions button {
+  flex: 1;
+  cursor: pointer;
+}
+
+
+#activityLog {
+  list-style: none;
+  border: 1px solid #aaa;
+  padding: 10px;
+  height: 400px;
+  overflow-y: auto;
+  background: #eee;
+  color: black;
+}
